@@ -122,8 +122,6 @@ Es una herramienta para aprender y no protege tu correo.
 
 La web es HTML, CSS y JavaScript sin frameworks, sin dependencias y sin paso de compilación. Usa scripts clásicos (no módulos) para que la página abra con doble clic. El script de terminal es Bash, con `grep`, `sed` y `tr`. Web y terminal usan las mismas reglas.
 
-Lo desarrollé con Claude (IA de Anthropic) como asistente de programación: yo definí qué quería explorar y los casos, probé el detector, busqué dónde fallaba y revisé los resultados.
-
 | Archivo | Qué contiene |
 |---|---|
 | `index.html` | La página. |
